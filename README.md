@@ -6,4 +6,4 @@ The planner for people who refuse to be average. A daily planner for Mac and Win
 
 This page holds the finished app only. The source code is not public. Found a problem? [Tell me here](https://github.com/Swastik221/stoic-releases/issues).
 
-Built by Swastik, with coffee. © 2026 Swastik. All rights reserved.
+© 2026 Stoic. All rights reserved.
